@@ -115,7 +115,7 @@ document.body.appendChild(box);
 function egg(h){box.innerHTML='<div style="max-width:400px;margin:auto">'+h+'<p><button style="background:var(--gold);color:#000;margin-top:20px">Gràcies, Àlex</button></p></div>';box.style.display='block';box.querySelector('button').onclick=()=>box.style.display='none';boom()}
 const sig=[...document.querySelectorAll('#card p,#card footer')].filter(e=>e.textContent.includes('Fet per')).pop();
 sig.style.cursor='pointer';sig.tabIndex=0;
-sig.onclick=()=>egg('<p style="font-size:5rem">👑</p><p class="hand">Has descobert el secret més important</p><h2 style="font-size:3rem;line-height:1">L’ÀLEX</h2><p>Fill, artista, geni i la veritable estrella del Nadal.</p><p class="hand">Què farien sense mi?</p><p>El papa encara estaria embolicant un val fet a mà. La mama no tindria invitació. El Nadal s’hauria cancel·lat.</p><p>El restaurant ja és bo, però aquesta web és millor. S’accepten aplaudiments, propines i el tros gran de torró.</p>');
+sig.onclick=()=>egg('<p style="font-size:5rem">👑</p><p class="hand">Has descobert el secret més important</p><h2 style="font-size:3rem;line-height:1">L’ÀLEX</h2><p>Fill, artista, geni i la veritable estrella del Nadal.</p><p class="hand">Què farien sense mi?</p><p>El papa encara estaria embolicant un val fet a mà. La mama no tindria invitació. El Nadal no seria tant perfecte.</p><p>El restaurant ja és bo, però aquesta web és millor. S’accepten aplaudiments, propines i el tros gran de torró.</p>');
 let taps=0;const lg=document.querySelector('h1 img');
 lg.onclick=()=>{if(++taps===5){taps=0;egg('<p style="font-size:4rem">🕵️</p><p class="hand">Ou de Pasqua trobat!</p><p>Val per una abraçada llarga, cortesia de l’Àlex (que, per cert, continua sent increïble).</p>')}};
 
